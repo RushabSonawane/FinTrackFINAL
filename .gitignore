@@ -1,0 +1,10 @@
+# ── Environment / Secret files ─────────────────────────
+config.js
+.env
+.env.local
+.env.production
+
+# ── OS / editor clutter ─────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
